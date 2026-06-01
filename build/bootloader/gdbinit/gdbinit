@@ -1,0 +1,2 @@
+source D:/new/QMI/build/bootloader/gdbinit/symbols
+source D:/new/QMI/build/bootloader/gdbinit/connect

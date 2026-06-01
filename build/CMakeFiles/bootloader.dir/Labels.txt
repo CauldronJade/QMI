@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/new/QMI/build/CMakeFiles/bootloader
+D:/new/QMI/build/CMakeFiles/bootloader.rule
+D:/new/QMI/build/CMakeFiles/bootloader-complete.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/new/QMI/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
