@@ -61,7 +61,7 @@ void app_main(void) {
     // 3. 蓝牙驱动初始化
     ESP_ERROR_CHECK(ble_drv_init());
 
-    ESP_LOGI(TAG, "系统完全启动，等待蓝牙连接...");
+    ESP_LOGI(TAG, "系统完全启动，等待蓝牙连接...");//
 
     xTaskCreate(ble_imu_report_task, "imu_task", 4096, NULL, 5, NULL);
 }
